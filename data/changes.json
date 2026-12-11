@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "project": "suhrano",
+      "projectName": "Suhrano Suhr",
+      "unit": "A3.2.2",
+      "type": "status",
+      "from": "available",
+      "to": "reserved"
+    },
+    {
+      "date": "2026-12-11",
+      "project": "suhrano",
+      "projectName": "Suhrano Suhr",
+      "unit": "A3.2.2",
+      "type": "price",
+      "priceFrom": 1080000,
+      "priceTo": null
+    },
+    {
+      "date": "2026-12-11",
+      "project": "suhrano",
+      "projectName": "Suhrano Suhr",
+      "unit": "B1.3.2",
+      "type": "status",
+      "from": "available",
+      "to": "sold"
+    },
+    {
+      "date": "2026-12-11",
+      "project": "suhrano",
+      "projectName": "Suhrano Suhr",
+      "unit": "C3.3.1",
+      "type": "status",
+      "from": "reserved",
+      "to": "available"
+    },
+    {
+      "date": "2026-12-11",
+      "project": "suhrano",
+      "projectName": "Suhrano Suhr",
+      "unit": "C3.3.1",
+      "type": "price",
+      "priceFrom": null,
+      "priceTo": 940000
+    },
+    {
       "date": "2026-11-27",
       "project": "suhrano",
       "projectName": "Suhrano Suhr",
