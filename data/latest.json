@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:55:57.136Z",
+  "generatedAt": "2026-12-18T11:15:59.863Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -910,7 +910,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-11T21:55:57.136Z",
+      "fetchedAt": "2026-12-18T11:15:59.863Z",
       "units": [
         {
           "id": "12a",
@@ -1146,7 +1146,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-11T21:55:57.136Z",
+      "fetchedAt": "2026-12-18T11:15:59.863Z",
       "units": [
         {
           "id": "A1.0.1",
@@ -1931,7 +1931,7 @@
           "floor": null,
           "price": null,
           "priceText": "–",
-          "status": "sold",
+          "status": "reserved",
           "extra": {
             "Keller": "11.8 m²",
             "Verfügbar ab": "01.01.2027"
@@ -2768,16 +2768,16 @@
       "summary": {
         "total": 90,
         "available": 61,
-        "reserved": 7,
-        "sold": 22,
+        "reserved": 8,
+        "sold": 21,
         "unknown": 0,
         "availableVolume": 55505000,
         "byRooms": {
           "4.5": {
             "total": 61,
             "available": 50,
-            "reserved": 2,
-            "sold": 9,
+            "reserved": 3,
+            "sold": 8,
             "unknown": 0,
             "availableVolume": 45150000
           },

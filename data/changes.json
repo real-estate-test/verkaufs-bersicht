@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "project": "suhrano",
+      "projectName": "Suhrano Suhr",
+      "unit": "B1.3.2",
+      "type": "status",
+      "from": "sold",
+      "to": "reserved"
+    },
+    {
       "date": "2026-12-11",
       "project": "suhrano",
       "projectName": "Suhrano Suhr",
