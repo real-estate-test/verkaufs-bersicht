@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:15:59.863Z",
+  "generatedAt": "2026-12-25T12:10:35.105Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -908,9 +908,10 @@
         8.395127
       ],
       "grouped": false,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Keine Einheiten erkannt – Seitenstruktur hat sich vermutlich geändert",
       "fetchedAt": "2026-12-18T11:15:59.863Z",
+      "stale": true,
       "units": [
         {
           "id": "12a",
@@ -1146,7 +1147,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-18T11:15:59.863Z",
+      "fetchedAt": "2026-12-25T12:10:35.105Z",
       "units": [
         {
           "id": "A1.0.1",
@@ -1318,9 +1319,9 @@
           "area": 103.3,
           "areaText": "103.3 m²",
           "floor": null,
-          "price": 880000,
-          "priceText": "880'000.–",
-          "status": "available",
+          "price": null,
+          "priceText": "–",
+          "status": "reserved",
           "extra": {
             "Aussenfläche": "11.9 m²",
             "Keller": "8.4 m²",
@@ -1894,9 +1895,9 @@
           "area": 87.2,
           "areaText": "87.2 m²",
           "floor": null,
-          "price": null,
-          "priceText": "–",
-          "status": "reserved",
+          "price": 725000,
+          "priceText": "725'000.–",
+          "status": "available",
           "extra": {
             "Aussenfläche": "13.8 m²",
             "Keller": "8.1 m²",
@@ -2074,7 +2075,7 @@
           "floor": null,
           "price": null,
           "priceText": "–",
-          "status": "reserved",
+          "status": "sold",
           "extra": {
             "Aussenfläche": "13.8 m²",
             "Keller": "7.8 m²",
@@ -2768,26 +2769,26 @@
       "summary": {
         "total": 90,
         "available": 61,
-        "reserved": 8,
-        "sold": 21,
+        "reserved": 7,
+        "sold": 22,
         "unknown": 0,
-        "availableVolume": 55505000,
+        "availableVolume": 55350000,
         "byRooms": {
           "4.5": {
             "total": 61,
-            "available": 50,
-            "reserved": 3,
+            "available": 49,
+            "reserved": 4,
             "sold": 8,
             "unknown": 0,
-            "availableVolume": 45150000
+            "availableVolume": 44270000
           },
           "3.5": {
             "total": 19,
-            "available": 5,
-            "reserved": 4,
-            "sold": 10,
+            "available": 6,
+            "reserved": 2,
+            "sold": 11,
             "unknown": 0,
-            "availableVolume": 3955000
+            "availableVolume": 4680000
           },
           "2.5": {
             "total": 3,
