@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:10:35.105Z",
+  "generatedAt": "2027-01-01T13:37:44.162Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -908,10 +908,9 @@
         8.395127
       ],
       "grouped": false,
-      "ok": false,
-      "error": "Keine Einheiten erkannt – Seitenstruktur hat sich vermutlich geändert",
-      "fetchedAt": "2026-12-18T11:15:59.863Z",
-      "stale": true,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2027-01-01T13:37:44.162Z",
       "units": [
         {
           "id": "12a",
@@ -1147,7 +1146,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T12:10:35.105Z",
+      "fetchedAt": "2027-01-01T13:37:44.162Z",
       "units": [
         {
           "id": "A1.0.1",
